@@ -55,7 +55,7 @@ def esegui():
             print("USA LA TESTA! Inserisci un numero intero.")
 
     #calcoliamo e stampiamo
-    print(f"ecco il risultato iterativo {somma_iterativa(n)}")
+    print("\n" + f"ecco il risultato iterativo {somma_iterativa(n)}")
     print(f"ecco il risultato ricorsivo {somma_ricorsiva(n)}")
 
 if __name__ == "__main__":

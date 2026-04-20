@@ -4,7 +4,7 @@ from sommatoria import esegui as esegui_sommatoria
 from fattoriale import esegui as esegui_fattoriale
 from potenza import esegui  as esegui_potenza
 from fibonacci import esegui as esegui_fibonacci
-# from euclide
+from euclide import esegui as esegui_euclide
 
 def menu():
     while True:
@@ -15,6 +15,7 @@ def menu():
         print("2. Calcola FATTORIALE")
         print("3. Calcola POTENZA")
         print("4. Calcola FIBONACCI")
+        print("5. Calcola l'MCD con Euclide")
         print("0. ESCI")
         print("-" * 80)
         
@@ -27,7 +28,9 @@ def menu():
         elif scelta == "3":
             esegui_potenza()
         elif scelta == "4":
-            esegui_fibonacci()    
+            esegui_fibonacci() 
+        elif scelta == "5":
+            esegui_euclide()   
         elif scelta == "0":
             print("Spegnimento sistema... Arrivederci!")
             break

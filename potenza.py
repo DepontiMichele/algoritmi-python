@@ -39,7 +39,7 @@ def esegui():
             print("USA LA TESTA! Inserisci un numero intero.")
 
     #calcoliamo e stampiamo
-    print(f"ecco il risultato iterativo {potenza_iterativa(n,k)}")
+    print("\n" + f"ecco il risultato iterativo {potenza_iterativa(n,k)}")
     print(f"ecco il risultato ricorsivo {potenza_ricorsiva(n,k)}")
 
 if __name__ == "__main__":

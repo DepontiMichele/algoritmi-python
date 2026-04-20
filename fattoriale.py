@@ -40,7 +40,7 @@ def esegui():
             print("USA LA TESTA! Inserisci un numero intero.")
 
     #calcoliamo e stampiamo
-    print(f"ecco il risultato iterativo {fattoriale_iterativo(n)}")
+    print("\n" + f"ecco il risultato iterativo {fattoriale_iterativo(n)}")
     print(f"ecco il risultato ricorsivo {fattoriale_ricorsivo(n)}")
 
 if __name__ == "__main__":
